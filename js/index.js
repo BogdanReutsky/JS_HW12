@@ -12,7 +12,6 @@ const k = Object.keys(user)
 console.log(k);
 for(let i of k){
     console.log(i, user[i]);
-    
 }
 console.log(user);
 
