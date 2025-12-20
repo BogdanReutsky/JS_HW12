@@ -9,9 +9,9 @@ user.hobby = "skydiving"
 user.premium = false
 
 const k = Object.keys(user)
-console.log(k);
-for(let i of k){
-    console.log(i, user[i]);
+for(const i of k){
+    console.log(`${i} : ${user[i]}`);
+    
 }
 console.log(user);
 
